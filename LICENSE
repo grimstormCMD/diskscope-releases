@@ -1,0 +1,49 @@
+DiskScope – Licensavtal för slutanvändare
+Copyright © 2026 Rickard Hedström. Alla rättigheter förbehållna.
+
+1. Upplåtelse
+   Du får kostnadsfritt installera och använda DiskScope ("Programmet") i
+   objektkodform (DiskScope.exe) på valfritt antal datorer, för privat och
+   kommersiellt bruk.
+
+2. Begränsningar
+   Utan skriftligt tillstånd från upphovsrättsinnehavaren får du inte
+   a) kopiera, ändra, översätta eller skapa bearbetningar av Programmets
+      källkod, eller använda källkoden i andra produkter;
+   b) sälja, hyra ut, licensiera vidare eller på annat sätt sprida Programmet
+      eller källkoden mot ersättning;
+   c) dekompilera, disassemblera eller på annat sätt försöka återskapa
+      källkoden, utom i den mån sådant uttryckligen är tillåtet enligt
+      tvingande lag;
+   d) ta bort eller ändra upphovsrätts- eller licensinformation.
+   Tillgång till källkodsförrådet ger ingen rätt utöver denna licens.
+
+3. Tredjepartskomponenter
+   Programmet innehåller .NET-runtime och andra komponenter som omfattas av
+   sina egna licenser (bland annat MIT). Dessa anges i THIRD-PARTY-NOTICES.txt
+   och har företräde framför detta avtal för respektive komponent.
+
+4. Ingen garanti
+   Programmet tillhandahålls "i befintligt skick" utan garantier av något
+   slag, uttryckliga eller underförstådda, inklusive men inte begränsat till
+   garantier om säljbarhet eller lämplighet för ett visst ändamål.
+
+5. Ansvarsbegränsning
+   Upphovsrättsinnehavaren ansvarar inte för skada av något slag, direkt
+   eller indirekt, som uppkommer genom användning av Programmet, i den
+   utsträckning lagen tillåter. Programmet utför endast läsoperationer och
+   ändrar, flyttar eller raderar inga filer.
+
+6. Upphörande
+   Licensen upphör automatiskt om du bryter mot villkoren. Du ska då sluta
+   använda Programmet och ta bort alla kopior.
+
+7. Tillämplig lag
+   Svensk lag gäller för detta avtal.
+
+------------------------------------------------------------------------------
+English summary: DiskScope is proprietary software, free to use. Copying,
+modifying, redistributing for a fee or reverse engineering the source code is
+not permitted without written permission. Provided "as is", without warranty.
+Third-party components are licensed under their own terms (see
+THIRD-PARTY-NOTICES.txt).
